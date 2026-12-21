@@ -1,78 +1,122 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TODOWN — Gestionnaire de téléchargements pour Windows</title>
-<meta name="description" content="Rassemblez vos liens, vidéos et torrents dans TODOWN pour Windows 64 bits. Découvrez l’interface et téléchargez la version 0.1.9.">
-<link rel="canonical" href="https://souma974.github.io/todown/">
-<meta property="og:title" content="TODOWN · Vos téléchargements sous Windows">
-<meta property="og:description" content="Liens directs, vidéos et torrents dans une seule fenêtre. Découvrez TODOWN et téléchargez la version 0.1.9.">
-<meta property="og:image" content="https://souma974.github.io/todown/images/downloads-light.png">
-<meta property="og:url" content="https://souma974.github.io/todown/">
-<link rel="icon" href="images/logo.png">
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{--paper:#f2f6fa;--ink:#17202b;--muted:#46596b;--card:white;--line:#cbd7e1;--sky:#c3dbf3;--lime:#defb37;--coal:#20262e;margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Segoe UI",Arial,sans-serif}
-body.dark{--paper:#13171d;--ink:#f3f7fa;--muted:#bfd0df;--card:#202832;--line:#394858;--sky:#30485d;--coal:#080e15}
-a{color:inherit;text-underline-offset:4px}button,a{touch-action:manipulation}button{font:inherit;cursor:pointer;color:inherit}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #498cd6;outline-offset:4px}
-.wrap{width:min(1360px,93%);margin:auto}header,nav,.brand,.controls,.modes,footer,.cta{display:flex;align-items:center;gap:12px}header,footer,.controls{justify-content:space-between}header{padding:24px 0}.brand{font-size:20px;letter-spacing:1.2px;font-weight:750;text-decoration:none}.brand img{width:37px;border-radius:12px}nav{gap:26px;font-size:14px}nav a{text-decoration:none}nav a:hover,footer a:hover{text-decoration:underline}
-button,.pill{border:1px solid var(--line);border-radius:50px;background:var(--card);padding:10px 18px;font-size:14px;font-weight:600;text-decoration:none}button:hover,.pill:hover,.cta:hover{filter:brightness(.93)}.hero{background:linear-gradient(124deg,var(--card),var(--sky));border-radius:36px;display:grid;grid-template-columns:37% 63%;align-items:center;padding:clamp(25px,3vw,54px);gap:0;min-height:510px}.intro{padding-right:7%}
-h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-weight:600;line-height:1.06;letter-spacing:-.045em}h1{font-size:clamp(42px,4.55vw,71px);margin:24px 0 18px}h2{font-size:clamp(30px,3.3vw,50px);margin-bottom:26px}h3{font-size:23px;margin-bottom:12px}p,figcaption,small{color:var(--muted)}.intro p{max-width:39ch;font-size:17px}
-.badge{font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:9px}.badge:before{content:"";width:9px;height:9px;border-radius:50%;background:#7d9a06;box-shadow:0 0 0 4px #a0bb1d30}
-.cta{display:inline-flex;margin:26px 0 10px;padding:15px 23px;border-radius:50px;background:var(--lime);color:#18202a;text-decoration:none;font-weight:700;box-shadow:0 4px 14px #253a5014}.cta svg{width:21px;height:21px}.intro small{display:block;font-size:13px}
-figure{min-width:0}.controls{gap:5px;margin-bottom:12px}.modes{background:var(--coal);padding:4px;border-radius:24px;gap:2px;flex-wrap:wrap}.modes button{padding:9px 14px;border:0;background:transparent;color:#fff;font-size:13px}.modes button[aria-pressed=true]{background:var(--lime);color:#161e27}.screen{display:block;border-radius:17px;box-shadow:0 16px 35px #0e233729;overflow:hidden}.screen img{width:100%;height:auto;display:block}figcaption{font-size:13px;margin:17px 4px 0}
-section:not(.hero){margin:76px auto}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}article{padding:30px;border-radius:25px;background:var(--card)}article b{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;margin-bottom:38px;background:var(--sky);font-weight:600}.features article:nth-child(2){background:var(--coal);color:white}.features article:nth-child(2) p{color:#d2dfeb}.features article:nth-child(2) b{background:var(--lime);color:#17202b}
-.install{background:var(--sky);border-radius:30px;padding:clamp(22px,4vw,60px)}.install article{padding:22px}.install article h3{font-size:20px}.install>p{margin-top:20px}details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font-size:18px;font-weight:600}details p{max-width:88ch;padding-top:12px;overflow-wrap:anywhere}code{font-size:14px;overflow-wrap:anywhere}.faq{max-width:960px}footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;flex-wrap:wrap}
-@media(max-width:1050px){.hero{grid-template-columns:1fr;gap:32px}.intro{padding:0}.intro p{max-width:65ch}h1 br{display:none}.grid{grid-template-columns:1fr}article b{margin-bottom:20px}nav{gap:14px}}
-@media(max-width:720px){nav{display:none}header{padding:16px 0}.hero{padding:22px 14px;border-radius:22px}.intro{padding:0 5px}h1{font-size:clamp(32px,9vw,44px)}.intro p{font-size:16px}.controls{flex-direction:column;align-items:stretch}.modes{border-radius:18px;justify-content:center}.modes button{padding:8px;font-size:12px;flex:1}.screen{border-radius:9px}.cta{font-size:14px;padding:14px 16px}section:not(.hero){margin:48px auto}.brand{font-size:17px}footer{justify-content:start}footer .brand{width:100%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TODOWN — Gestionnaire de téléchargements pour Windows</title>
+  <meta name="description" content="Gérez liens directs, vidéos et torrents dans une seule fenêtre. Découvrez les quatre écrans de TODOWN et téléchargez la version 0.1.9 pour Windows 64 bits.">
+  <link rel="canonical" href="https://souma974.github.io/todown/">
+  <meta property="og:title" content="TODOWN — Liens, vidéos, torrents. Une seule fenêtre.">
+  <meta property="og:description" content="Découvrez TODOWN et téléchargez la version 0.1.9 pour Windows 64 bits.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://souma974.github.io/todown/images/partage.png">
+  <meta property="og:image:alt" content="TODOWN, gestionnaire de téléchargements pour Windows 64 bits">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="https://souma974.github.io/todown/">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
 </head>
 <body>
-<header class="wrap"><a class="brand" href="./"><img src="images/logo.png" alt="">TODOWN</a>
-<nav><a href="#fonctions">Fonctionnalités</a><a href="#installation">Installation</a><a href="#faq">Questions</a><a href="https://github.com/souma974/todown">GitHub ↗</a></nav>
-<button id="theme" type="button">Mode sombre</button></header>
-<main class="wrap">
-<section class="hero">
-<div class="intro"><span class="badge">Version 0.1.9 · Windows 64 bits</span>
-<h1>Tous vos<br> fichiers,<br> une seule<br> fenêtre.</h1>
-<p>Collez vos liens, choisissez la qualité de vos vidéos et suivez chaque téléchargement dans TODOWN.</p>
-<a class="cta" href="https://github.com/souma974/todown/releases/download/v0.1.9/TODOWN-Setup.exe"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Télécharger pour Windows</a>
-<small>EXE · 7,3 Mo · <a href="#installation">Guide d’installation</a></small></div>
-<figure><div class="controls"><div class="modes" role="group" aria-label="Aperçus de TODOWN"><button data-page="downloads" aria-pressed="true">Téléchargements</button><button data-page="capture" aria-pressed="false">Capture</button><button data-page="format" aria-pressed="false">Vidéo</button><button data-page="settings" aria-pressed="false">Réglages</button></div></div>
-<a class="screen" href="images/downloads-light.png" target="_blank" rel="noopener" aria-label="Agrandir la capture dans un nouvel onglet"><img id="shot" src="images/downloads-light.png" width="1180" height="700" alt="Liste des transferts et détails du fichier sélectionné"></a>
-<figcaption aria-live="polite">Aperçu de démonstration · Cliquez sur la capture pour l’agrandir.</figcaption></figure>
-</section>
-<section id="fonctions" class="features"><h2>Du lien au fichier.</h2><div class="grid">
-<article><b>01</b><h3>Collectez vos liens</h3><p>Collez un texte entier pour en extraire les liens. Vérifiez la disponibilité des fichiers, renommez-les et regroupez-les par dossier.</p></article>
-<article><b>02</b><h3>Choisissez le format</h3><p>Sur Pinterest, YouTube, TikTok ou Facebook, choisissez parmi les formats disponibles. Vous pouvez aussi extraire la piste audio avec FFmpeg.</p></article>
-<article><b>03</b><h3>Suivez les transferts</h3><p>Contrôlez le débit, mettez un fichier en pause et reprenez le transfert si le serveur le permet. Ouvrez le dossier depuis la notification de fin.</p></article>
-</div></section>
-<section id="installation" class="install"><h2>Installer TODOWN</h2><div class="grid">
-<article><h3>1. Télécharger</h3><p>Récupérez <a href="https://github.com/souma974/todown/releases/download/v0.1.9/TODOWN-Setup.exe">TODOWN-Setup.exe</a> depuis GitHub Releases. Le fichier est destiné à Windows 64 bits.</p></article>
-<article><h3>2. Installer</h3><p>Ouvrez le fichier et suivez les étapes de l’assistant. Choisissez si vous souhaitez un raccourci sur le bureau.</p></article>
-<article><h3>3. Configurer</h3><p>Choisissez le dossier de destination dans Réglages, puis ouvrez Capture de liens et collez votre premier lien.</p></article></div>
-<p>L’installateur 0.1.9 ne porte pas de signature numérique. Windows peut afficher un avertissement. Vérifiez la provenance du fichier et son empreinte avant de l’exécuter.</p>
-<details><summary>Vérifier le fichier téléchargé</summary><p>Dans PowerShell, ouvrez le dossier du fichier puis lancez <code>Get-FileHash .\TODOWN-Setup.exe -Algorithm SHA256</code>. Comparez le résultat avec l’empreinte de cette version.</p><p><code>6a8312326b4681e14daba7a3aee2e5bc206569bd348b4588b3bc1db84ab9052d</code></p></details></section>
-<section id="faq" class="faq"><h2>Questions fréquentes</h2>
-<details><summary>Comment télécharger une vidéo Pinterest ?</summary><p>Dans Réglages, ouvrez Vidéos en ligne et installez le module yt-dlp. Collez le lien de l’épingle dans Capture de liens et lancez l’analyse. Choisissez ensuite un format disponible. FFmpeg est requis pour fusionner des pistes séparées ou produire un MP3. Utilisez uniquement des contenus que vous êtes autorisé à télécharger.</p></details>
-<details><summary>Quels autres liens puis-je ajouter ?</summary><p>TODOWN gère les fichiers directs HTTP et HTTPS, les liens magnet et les fichiers .torrent. Certains hébergeurs peuvent nécessiter un abonnement distinct.</p></details>
-<details><summary>Comment changer le thème ?</summary><p>Utilisez le bouton Clair ou Sombre en haut de TODOWN. Dans Réglages puis Général, choisissez Système pour suivre le thème de Windows.</p></details>
-<details><summary>Comment signaler un problème ?</summary><p><a href="https://github.com/souma974/todown/issues/new">Ouvrez un ticket GitHub</a> avec la version de Windows, la version de TODOWN et les étapes pour reproduire le problème. Retirez les données personnelles et les liens privés de vos captures.</p></details>
-</section>
-</main>
-<footer class="wrap"><span class="brand"><img src="images/logo.png" alt="">TODOWN</span><a href="https://github.com/souma974/todown/releases/tag/v0.1.9">Version 0.1.9</a><a href="https://github.com/souma974/todown">Dépôt GitHub ↗</a><a href="#">Retour en haut ↑</a></footer>
-<script>
-const theme=document.querySelector('#theme'),shot=document.querySelector('#shot'),tabs=[...document.querySelectorAll('[data-page]')];
-let dark=matchMedia('(prefers-color-scheme: dark)').matches,page='downloads';
-function render(){
-document.body.classList.toggle('dark',dark);
-theme.textContent=dark?'Mode clair':'Mode sombre';
-for(const tab of tabs)tab.setAttribute('aria-pressed',String(tab.dataset.page===page));
-shot.src='images/'+page+'-'+(dark?'dark':'light')+'.png';
-shot.closest('a').href=shot.src;
-shot.alt='TODOWN · '+tabs.find(t=>t.dataset.page===page).textContent+' en mode '+(dark?'sombre':'clair');
-}
-tabs.forEach(t=>t.onclick=()=>{page=t.dataset.page;render()});
-theme.onclick=()=>{dark=!dark;render()};render();
-</script>
-</body></html>
+  <a class="skip" href="#apercu">Aller à la visite interactive</a>
+  <header class="wrap">
+    <a class="brand" href="./"><img src="images/logo.png" width="38" height="38" alt="">TODOWN</a>
+    <nav aria-label="Navigation principale">
+      <a href="#apercu">Aperçu</a><a href="#fonctions">Fonctionnalités</a>
+      <a href="#installation">Installation</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="tools">
+      <a href="https://github.com/souma974/todown">GitHub ↗</a>
+      <button id="theme" hidden aria-label="Mode sombre" aria-pressed="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <a class="version" href="https://github.com/souma974/todown/releases/tag/v0.1.9">TODOWN 0.1.9 <span>·</span> Windows 64 bits ↗</a>
+        <h1>Liens, vidéos, torrents.<br><em>Une seule fenêtre.</em></h1>
+        <p>Collez vos liens, choisissez le format de vos vidéos et suivez chaque transfert dans TODOWN.</p>
+        <div class="actions"><a class="cta" href="https://github.com/souma974/todown/releases/download/v0.1.9/TODOWN-Setup.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Télécharger pour Windows</a><a href="#installation">Guide d’installation ↓</a></div>
+        <small>EXE · 7,3 Mo · Installateur non signé</small>
+      </div>
+    </section>
+    <figure id="apercu" class="wrap">
+      <div id="switcher" role="group" aria-label="Choisir un écran" hidden>
+        <button data-page="downloads" aria-pressed="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v6H4zM4 14h16v6H4z"/></svg>Transferts</button>
+        <button data-page="capture" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15l6-6M6 12 4 14a4.25 4.25 0 0 0 6 6l3-3M11 7l3-3a4.25 4.25 0 0 1 6 6l-2 2"/></svg>Capture</button>
+        <button data-page="format" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM10 8l6 4-6 4z"/></svg>Vidéo</button>
+        <button data-page="settings" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h7m4 0h5M4 17h4m4 0h8M15 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0M12 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg>Réglages</button>
+      </div>
+      <a class="screen" href="images/downloads-light.png" aria-label="Agrandir la capture de démonstration" target="_blank" rel="noopener">
+        <img id="shot" width="1180" height="700" src="images/downloads-light.png" alt="Liste des transferts et détails du fichier sélectionné">
+      </a>
+      <figcaption><span aria-live="polite" id="caption">Sélectionnez un fichier pour voir sa progression et le temps restant.</span>
+        <a id="zoom" href="images/downloads-light.png" target="_blank" rel="noopener">Agrandir ↗</a>
+      </figcaption>
+    </figure>
+    <section id="fonctions" class="wrap block">
+      <p class="eyebrow">Fonctionnalités</p>
+      <h2>Du premier lien au dernier fichier</h2>
+      <div class="grid">
+        <article><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8v4H8zM7 5H4v16h16V5h-3M8 12h8m-8 4h5"/></svg>
+          <h3>Ajout par lot</h3><p>Collez un texte entier pour en extraire les liens. Vérifiez les fichiers disponibles, renommez-les et regroupez-les par dossier.</p>
+          <a data-show="capture" href="#apercu">Voir la capture de liens ↑</a>
+        </article>
+        <article><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM10 9l5 3-5 3z"/></svg>
+          <h3>Vidéo et audio</h3><p>Sur Pinterest, YouTube, TikTok ou Facebook, choisissez parmi les formats proposés pour chaque vidéo. Avec FFmpeg, extrayez aussi le son en MP3.</p>
+          <a data-show="format" href="#apercu">Voir le choix du format ↑</a>
+        </article>
+        <article><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h3l4-11 4 13 3-8h4"/></svg>
+          <h3>Contrôle du débit</h3><p>Limitez la vitesse ou le nombre de transferts simultanés. Mettez un fichier en pause et reprenez le téléchargement si le serveur le permet.</p>
+          <a data-show="downloads" href="#apercu">Voir les transferts ↑</a>
+        </article>
+      </div>
+    </section>
+    <section class="wrap block install" id="installation">
+      <div><p class="eyebrow">Windows 64 bits</p><h2>Installer TODOWN</h2>
+        <a class="cta" href="https://github.com/souma974/todown/releases/download/v0.1.9/TODOWN-Setup.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Télécharger pour Windows</a>
+        <p>Version 0.1.9 · 7,3 Mo · <a href="https://github.com/souma974/todown/releases">Toutes les versions ↗</a></p>
+      </div>
+      <div>
+        <ol>
+          <li><strong>Vérifiez le téléchargement</strong><p>L’installateur ne porte pas de signature numérique. Windows peut afficher un avertissement. Vérifiez la provenance et l’empreinte du fichier avant de l’ouvrir.</p></li>
+          <li><strong>Lancez TODOWN-Setup.exe</strong><p>Suivez les étapes de l’assistant. Dans TODOWN, ouvrez Réglages puis Général pour choisir le dossier de destination.</p></li>
+          <li><strong>Ajoutez votre premier lien</strong><p>Dans Capture de liens, collez une adresse et cliquez sur Analyser les liens. Sélectionnez les fichiers et démarrez le transfert.</p></li>
+        </ol>
+        <details id="verification">
+          <summary>Vérifier l’empreinte SHA‑256</summary>
+          <p>Dans le dossier du téléchargement, lancez cette commande avec PowerShell.</p>
+          <code>Get-FileHash .\TODOWN-Setup.exe -Algorithm SHA256</code>
+          <p>Comparez le résultat avec l’<a href="https://github.com/souma974/todown/releases/download/v0.1.9/SHA256SUMS.txt">empreinte publiée sur GitHub</a>.</p>
+          <code id="hash">6a8312326b4681e14daba7a3aee2e5bc206569bd348b4588b3bc1db84ab9052d</code>
+          <button id="copy" hidden>Copier l’empreinte</button><span id="feedback" role="status"></span>
+        </details>
+      </div>
+    </section>
+    <section class="wrap block faq" id="faq">
+      <h2>Questions fréquentes</h2>
+      <details><summary>Comment télécharger une vidéo Pinterest ?</summary>
+        <p>Dans Réglages, ouvrez Vidéos en ligne et installez yt-dlp. Collez le lien de l’épingle dans Capture de liens et lancez l’analyse. Choisissez un format disponible. FFmpeg est requis pour fusionner des pistes séparées ou produire un MP3. Utilisez uniquement des contenus que vous êtes autorisé à télécharger.</p>
+      </details>
+      <details><summary>Quels autres liens puis-je ajouter ?</summary>
+        <p>TODOWN gère les fichiers directs HTTP et HTTPS, les liens magnet et les fichiers .torrent. Certains hébergeurs peuvent nécessiter un abonnement distinct.</p>
+      </details>
+      <details><summary>Comment activer le mode sombre dans l’application ?</summary>
+        <p>Utilisez le bouton Clair ou Sombre en haut de TODOWN. Dans <a href="#apercu" data-show="settings">Réglages</a> puis Général, choisissez Système pour suivre le thème de Windows.</p>
+      </details>
+      <details><summary>Où signaler un problème ?</summary>
+        <p><a href="https://github.com/souma974/todown/issues/new">Ouvrez un ticket GitHub</a> avec les versions de Windows et de TODOWN et les étapes pour reproduire le problème. Retirez les données personnelles et les liens privés de vos captures.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#"><img src="images/logo.png" width="32" height="32" alt="">TODOWN</a>
+    <a href="https://github.com/souma974/todown">Dépôt GitHub ↗</a>
+    <a href="https://github.com/souma974/todown/releases">Versions ↗</a>
+    <a href="#">Retour en haut ↑</a>
+  </footer>
+</body>
+</html>
