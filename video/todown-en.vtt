@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.166 --> 00:00:05.791
+Here's how to download a Pinterest video with TODOWN on Windows.
+
+00:00:06.166 --> 00:00:09.562
+In Settings, open Online videos.
+
+00:00:09.562 --> 00:00:14.018
+Make sure yt-dlp and FFmpeg are installed.
+
+00:00:14.500 --> 00:00:19.173
+Open a Pinterest video you have permission to download.
+
+00:00:19.173 --> 00:00:23.081
+Copy its address with Ctrl + L, then Ctrl + C.
+
+00:00:23.541 --> 00:00:29.250
+Open Link capture, click the text box and paste the address with Ctrl + V.
+
+00:00:29.625 --> 00:00:31.616
+Click Analyze links.
+
+00:00:31.616 --> 00:00:35.400
+TODOWN looks up the available formats.
+
+00:00:35.875 --> 00:00:39.959
+For this pin, I’m choosing MP4 at 720p.
+
+00:00:39.959 --> 00:00:43.520
+The video is fifteen seconds long.
+
+00:00:44.000 --> 00:00:45.401
+Click Download.
+
+00:00:45.401 --> 00:00:50.448
+You can track speed and progress in the download list.
+
+00:00:50.916 --> 00:00:56.541
+Once the transfer is complete, click Open folder in the notification.
+
+00:00:56.916 --> 00:01:01.123
+The MP4 contains both video and audio.
+
+00:01:01.123 --> 00:01:04.222
+You can now play it offline.

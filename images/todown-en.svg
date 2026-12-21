@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="376" viewBox="0 0 1280 376" role="img" aria-label="TODOWN for 64-bit Windows">
+<defs><linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#101c2c"/><stop offset="1" stop-color="#192f49"/></linearGradient></defs>
+<rect width="1280" height="376" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#fff">
+<g transform="translate(67 65)" fill="#defb37"><path d="M0 0h10v10H0zM12 0h10v10H12zM0 12h10v10H0zM12 12h10v10H12z"/></g>
+<text x="105" y="84" font-size="20" letter-spacing="3" font-weight="600" fill="#defb37">64-BIT WINDOWS</text>
+<text x="60" y="203" font-size="108" font-weight="bold" letter-spacing="-4">TODOWN</text>
+<text x="67" y="263" font-size="33" fill="#d2e4fa">Links, videos, torrents.</text>
+<text x="67" y="306" font-size="33" fill="#d2e4fa">One window.</text>
+</g>
+<g transform="translate(955 188)"><g fill="none" stroke="#90b4d6" stroke-width="1.5">
+<circle r="112" opacity="0.43"/><circle r="147" opacity="0.39"/><circle r="182" opacity="0.35"/><circle r="217" opacity="0.31"/><circle r="252" opacity="0.27"/><circle r="287" opacity="0.22999999999999998"/><circle r="322" opacity="0.19"/><circle r="357" opacity="0.14999999999999997"/><circle r="392" opacity="0.10999999999999999"/><circle r="427" opacity="0.07"/></g>
+<circle r="112" fill="none" stroke="#ddfa3f" stroke-width="7" stroke-dasharray="490 218" stroke-linecap="round" transform="rotate(-108)"/>
+<circle r="85" fill="#defb37"/>
+<path d="M0 -43V18M-28 -8 0 20 28 -8M-31 42H31" stroke="#132137" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g fill="#defb37"><circle cx="-165" cy="77" r="6"/><circle cx="210" cy="-55" r="5"/></g>
+<g fill="#91bdf8"><circle cx="-235" cy="-91" r="6"/><circle cx="110" cy="98" r="7"/></g>
+<g transform="translate(-144 -103)"><rect x="-40" y="-19" width="80" height="38" rx="19" fill="#263951" stroke="#506886"/><text y="6" fill="#eaf4ff" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="17">MP4</text></g><g transform="translate(157 -113)"><rect x="-40" y="-19" width="80" height="38" rx="19" fill="#263951" stroke="#506886"/><text y="6" fill="#eaf4ff" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="17">ZIP</text></g><g transform="translate(170 70)"><rect x="-40" y="-19" width="80" height="38" rx="19" fill="#263951" stroke="#506886"/><text y="6" fill="#eaf4ff" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="17">MP3</text></g><g transform="translate(-98 140)"><rect x="-40" y="-19" width="80" height="38" rx="19" fill="#263951" stroke="#506886"/><text y="6" fill="#eaf4ff" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="17">PDF</text></g></g>
+</svg>

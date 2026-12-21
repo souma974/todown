@@ -4,10 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TODOWN — Gestionnaire de téléchargements pour Windows</title>
-  <meta name="description" content="Gérez liens directs, vidéos et torrents dans une seule fenêtre. Découvrez les quatre écrans de TODOWN et téléchargez la version 0.1.9 pour Windows 64 bits.">
+  <meta name="description" content="Gérez liens directs, vidéos et torrents dans une seule fenêtre. Découvrez les quatre écrans de TODOWN et téléchargez la version 0.2.0 pour Windows 64 bits.">
+  <link rel="alternate" hreflang="en" href="https://souma974.github.io/todown/en.html">
+  <link rel="alternate" hreflang="fr" href="https://souma974.github.io/todown/">
   <link rel="canonical" href="https://souma974.github.io/todown/">
   <meta property="og:title" content="TODOWN — Liens, vidéos, torrents. Une seule fenêtre.">
-  <meta property="og:description" content="Découvrez TODOWN et téléchargez la version 0.1.9 pour Windows 64 bits.">
+  <meta property="og:description" content="Découvrez TODOWN et téléchargez la version 0.2.0 pour Windows 64 bits.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:image" content="https://souma974.github.io/todown/images/partage.png">
@@ -23,10 +25,11 @@
   <header class="wrap">
     <a class="brand" href="./"><img src="images/logo.png" width="38" height="38" alt="">TODOWN</a>
     <nav aria-label="Navigation principale">
-      <a href="#apercu">Aperçu</a><a href="#fonctions">Fonctionnalités</a>
+      <a href="#apercu">Aperçu</a><a href="#demo">Démo</a><a href="#fonctions">Fonctionnalités</a>
       <a href="#installation">Installation</a><a href="#faq">FAQ</a>
     </nav>
     <div class="tools">
+      <a class="lang" href="en.html" hreflang="en" lang="en">English</a>
       <a href="https://github.com/souma974/todown">GitHub ↗</a>
       <button id="theme" hidden aria-label="Mode sombre" aria-pressed="false">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg>
@@ -37,11 +40,11 @@
   <main>
     <section class="hero">
       <div class="wrap">
-        <a class="version" href="https://github.com/souma974/todown/releases/tag/v0.1.9">TODOWN 0.1.9 <span>·</span> Windows 64 bits ↗</a>
+        <a class="version" href="https://github.com/souma974/todown/releases/tag/v0.2.0">TODOWN 0.2.0 <span>·</span> Windows 64 bits ↗</a>
         <h1>Liens, vidéos, torrents.<br><em>Une seule fenêtre.</em></h1>
         <p>Collez vos liens, choisissez le format de vos vidéos et suivez chaque transfert dans TODOWN.</p>
-        <div class="actions"><a class="cta" href="https://github.com/souma974/todown/releases/download/v0.1.9/TODOWN-Setup.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Télécharger pour Windows</a><a href="#installation">Guide d’installation ↓</a></div>
-        <small>EXE · 7,3 Mo · Installateur non signé</small>
+        <div class="actions"><a class="cta" href="https://github.com/souma974/todown/releases/download/v0.2.0/TODOWN-Setup.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Télécharger pour Windows</a><a href="#demo" class="watch">▶ Voir la démo · 1 min 05</a></div>
+        <small>EXE · 7,3 Mo · Signé par SOUMA · <a href="#installation">Vérification</a></small>
       </div>
     </section>
     <figure id="apercu" class="wrap">
@@ -58,6 +61,31 @@
         <a id="zoom" href="images/downloads-light.png" target="_blank" rel="noopener">Agrandir ↗</a>
       </figcaption>
     </figure>
+    <section class="wrap block demo" id="demo">
+      <p class="eyebrow">Démo vidéo · 1 min 05</p>
+      <h2>Télécharger une vidéo Pinterest</h2>
+      <div class="player">
+        <video playsinline controls preload="metadata" poster="video/pinterest.png" width="1600" height="900" aria-label="Du lien Pinterest au MP4">
+          <source src="video/pinterest.mp4" type="video/mp4">
+          <track kind="captions" label="Français" srclang="fr" src="video/todown-fr.vtt" default>
+          <track kind="subtitles" label="English" srclang="en" src="video/todown-en.vtt">
+        </video>
+        <div class="chapters" hidden>
+          <button data-time="0"><span>0:00</span> Présentation</button>
+          <button data-time="6"><span>0:06</span> Vérifier yt-dlp et FFmpeg</button>
+          <button data-time="14.333"><span>0:14</span> Copier le lien Pinterest</button>
+          <button data-time="23.375"><span>0:23</span> Coller et analyser le lien</button>
+          <button data-time="35.708"><span>0:35</span> Choisir le format MP4</button>
+          <button data-time="43.833"><span>0:43</span> Suivre le téléchargement</button>
+          <button data-time="50.75"><span>0:50</span> Retrouver le fichier</button>
+          <button data-time="56.75"><span>0:56</span> Vérifier la vidéo et le son</button>
+        </div>
+      </div>
+      <div class="video-meta"><span>Voix de synthèse en français · Sous-titres français et anglais</span>
+        <a href="video/pinterest.mp4" download>Télécharger la démo ↓</a>
+      </div>
+      <details><summary>Lire la transcription</summary><p>Voici comment télécharger une vidéo Pinterest avec TODOWN sous Windows. Dans Réglages, ouvrez Vidéos en ligne. Vérifiez que yt-dlp et FFmpeg sont installés. Sur Pinterest, ouvrez une vidéo que vous pouvez télécharger. Copiez son adresse avec Ctrl + L, puis Ctrl + C. Dans Capture de liens, cliquez dans la zone de texte et collez l’adresse avec Ctrl + V. Cliquez sur Analyser les liens. TODOWN recherche les formats disponibles. Pour cette épingle, je choisis le format MP4 en 720p. La vidéo dure quinze secondes. Cliquez sur Télécharger. Dans la liste, vous pouvez suivre le débit et la progression. Une fois le transfert terminé, cliquez sur Ouvrir le dossier dans la notification. Le fichier MP4 contient bien la vidéo et le son. Vous pouvez maintenant le lire hors connexion.</p></details>
+    </section>
     <section id="fonctions" class="wrap block">
       <p class="eyebrow">Fonctionnalités</p>
       <h2>Du premier lien au dernier fichier</h2>
@@ -78,27 +106,30 @@
     </section>
     <section class="wrap block install" id="installation">
       <div><p class="eyebrow">Windows 64 bits</p><h2>Installer TODOWN</h2>
-        <a class="cta" href="https://github.com/souma974/todown/releases/download/v0.1.9/TODOWN-Setup.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Télécharger pour Windows</a>
-        <p>Version 0.1.9 · 7,3 Mo · <a href="https://github.com/souma974/todown/releases">Toutes les versions ↗</a></p>
+        <a class="cta" href="https://github.com/souma974/todown/releases/download/v0.2.0/TODOWN-Setup.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Télécharger pour Windows</a>
+        <p>Version 0.2.0 · 7,3 Mo · <a href="https://github.com/souma974/todown/releases">Toutes les versions ↗</a></p>
       </div>
       <div>
         <ol>
-          <li><strong>Vérifiez le téléchargement</strong><p>L’installateur ne porte pas de signature numérique. Windows peut afficher un avertissement. Vérifiez la provenance et l’empreinte du fichier avant de l’ouvrir.</p></li>
-          <li><strong>Lancez TODOWN-Setup.exe</strong><p>Suivez les étapes de l’assistant. Dans TODOWN, ouvrez Réglages puis Général pour choisir le dossier de destination.</p></li>
+          <li><strong>Vérifiez le téléchargement</strong><p>SOUMA a signé l’installateur avec un certificat privé. Windows peut afficher un avertissement si votre PC ne reconnaît pas cette autorité. Vérifiez la source et l’empreinte du fichier avant de l’ouvrir.</p></li>
+          <li><strong>Lancez TODOWN-Setup.exe</strong><p>Suivez les étapes de l’assistant. Dans TODOWN, ouvrez Réglages puis Général pour choisir la langue et le dossier de destination.</p></li>
           <li><strong>Ajoutez votre premier lien</strong><p>Dans Capture de liens, collez une adresse et cliquez sur Analyser les liens. Sélectionnez les fichiers et démarrez le transfert.</p></li>
         </ol>
         <details id="verification">
           <summary>Vérifier l’empreinte SHA‑256</summary>
           <p>Dans le dossier du téléchargement, lancez cette commande avec PowerShell.</p>
           <code>Get-FileHash .\TODOWN-Setup.exe -Algorithm SHA256</code>
-          <p>Comparez le résultat avec l’<a href="https://github.com/souma974/todown/releases/download/v0.1.9/SHA256SUMS.txt">empreinte publiée sur GitHub</a>.</p>
-          <code id="hash">6a8312326b4681e14daba7a3aee2e5bc206569bd348b4588b3bc1db84ab9052d</code>
+          <p>Comparez le résultat avec l’<a href="https://github.com/souma974/todown/releases/download/v0.2.0/SHA256SUMS.txt">empreinte publiée sur GitHub</a>.</p>
+          <code id="hash">e8d144c1faa78d24237baa3ec5aee8a24629fff07070eae5edff693f3d8f1eb0</code>
           <button id="copy" hidden>Copier l’empreinte</button><span id="feedback" role="status"></span>
         </details>
       </div>
     </section>
     <section class="wrap block faq" id="faq">
       <h2>Questions fréquentes</h2>
+      <details><summary>Comment passer du français à l’anglais ?</summary>
+        <p>Dans TODOWN, ouvrez Réglages → Général → Langue. Choisissez Français ou English. Le changement est immédiat et votre choix est enregistré.</p>
+      </details>
       <details><summary>Comment télécharger une vidéo Pinterest ?</summary>
         <p>Dans Réglages, ouvrez Vidéos en ligne et installez yt-dlp. Collez le lien de l’épingle dans Capture de liens et lancez l’analyse. Choisissez un format disponible. FFmpeg est requis pour fusionner des pistes séparées ou produire un MP3. Utilisez uniquement des contenus que vous êtes autorisé à télécharger.</p>
       </details>

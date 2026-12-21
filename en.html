@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TODOWN — Download manager for Windows</title>
+  <meta name="description" content="Manage direct links, videos and torrents in one window. Explore TODOWN and download version 0.2.0 for 64-bit Windows.">
+  <link rel="alternate" hreflang="en" href="https://souma974.github.io/todown/en.html">
+  <link rel="alternate" hreflang="fr" href="https://souma974.github.io/todown/">
+  <link rel="canonical" href="https://souma974.github.io/todown/en.html">
+  <meta property="og:title" content="TODOWN — Links, videos, torrents. One window.">
+  <meta property="og:description" content="Explore TODOWN and download version 0.2.0 for 64-bit Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://souma974.github.io/todown/images/partage.png">
+  <meta property="og:image:alt" content="TODOWN, download manager for 64-bit Windows">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="https://souma974.github.io/todown/en.html">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#apercu">Skip to the interactive tour</a>
+  <header class="wrap">
+    <a class="brand" href="en.html"><img src="images/logo.png" width="38" height="38" alt="">TODOWN</a>
+    <nav aria-label="Main navigation">
+      <a href="#apercu">Preview</a><a href="#demo">Demo</a><a href="#fonctions">Features</a>
+      <a href="#installation">Installation</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="tools">
+      <a class="lang" href="./" hreflang="fr" lang="fr">Français</a>
+      <a href="https://github.com/souma974/todown">GitHub ↗</a>
+      <button id="theme" hidden aria-label="Dark mode" aria-pressed="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <a class="version" href="https://github.com/souma974/todown/releases/tag/v0.2.0">TODOWN 0.2.0 <span>·</span> 64-bit Windows ↗</a>
+        <h1>Links, videos, torrents.<br><em>One window.</em></h1>
+        <p>Paste your links, select video quality and track each download in TODOWN.</p>
+        <div class="actions"><a class="cta" href="https://github.com/souma974/todown/releases/download/v0.2.0/TODOWN-Setup.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Windows</a><a href="#demo" class="watch">▶ Watch demo · 1:05</a></div>
+        <small>EXE · 7.3 MB · Signed by SOUMA · <a href="#installation">Verification</a></small>
+      </div>
+    </section>
+    <figure id="apercu" class="wrap">
+      <div id="switcher" role="group" aria-label="Choose a screen" hidden>
+        <button data-page="downloads" aria-pressed="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v6H4zM4 14h16v6H4z"/></svg>Downloads</button>
+        <button data-page="capture" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15l6-6M6 12 4 14a4.25 4.25 0 0 0 6 6l3-3M11 7l3-3a4.25 4.25 0 0 1 6 6l-2 2"/></svg>Capture</button>
+        <button data-page="format" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM10 8l6 4-6 4z"/></svg>Video</button>
+        <button data-page="settings" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h7m4 0h5M4 17h4m4 0h8M15 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0M12 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg>Settings</button>
+      </div>
+      <a class="screen" href="images/downloads-light-en.png" aria-label="Enlarge the demo screenshot" target="_blank" rel="noopener">
+        <img id="shot" width="1180" height="700" src="images/downloads-light-en.png" alt="Downloads and selected file details">
+      </a>
+      <figcaption><span aria-live="polite" id="caption">Select a file to see its progress and remaining time.</span>
+        <a id="zoom" href="images/downloads-light-en.png" target="_blank" rel="noopener">Enlarge ↗</a>
+      </figcaption>
+    </figure>
+    <section class="wrap block demo" id="demo">
+      <p class="eyebrow">Video demo · 1:05</p>
+      <h2>Download a Pinterest video</h2>
+      <div class="player">
+        <video playsinline controls preload="metadata" poster="video/pinterest.png" width="1600" height="900" aria-label="From a Pinterest link to an MP4 file">
+          <source src="video/pinterest.mp4" type="video/mp4">
+          <track kind="captions" label="Français" srclang="fr" src="video/todown-fr.vtt">
+          <track kind="subtitles" label="English" srclang="en" src="video/todown-en.vtt" default>
+        </video>
+        <div class="chapters" hidden>
+          <button data-time="0"><span>0:00</span> Overview</button>
+          <button data-time="6"><span>0:06</span> Check yt-dlp and FFmpeg</button>
+          <button data-time="14.333"><span>0:14</span> Copy the Pinterest link</button>
+          <button data-time="23.375"><span>0:23</span> Paste and analyze the link</button>
+          <button data-time="35.708"><span>0:35</span> Choose MP4 quality</button>
+          <button data-time="43.833"><span>0:43</span> Track the download</button>
+          <button data-time="50.75"><span>0:50</span> Find the file</button>
+          <button data-time="56.75"><span>0:56</span> Check video and audio</button>
+        </div>
+      </div>
+      <div class="video-meta"><span>French synthetic narration · English and French subtitles</span>
+        <a href="video/pinterest.mp4" download>Download the demo ↓</a>
+      </div>
+      <details><summary>Read the transcript</summary><p>Here's how to download a Pinterest video with TODOWN on Windows. In Settings, open Online videos. Make sure yt-dlp and FFmpeg are installed. Open a Pinterest video you have permission to download. Copy its address with Ctrl + L, then Ctrl + C. Open Link capture, click the text box and paste the address with Ctrl + V. Click Analyze links. TODOWN looks up the available formats. For this pin, I’m choosing MP4 at 720p. The video is fifteen seconds long. Click Download. You can track speed and progress in the download list. Once the transfer is complete, click Open folder in the notification. The MP4 contains both video and audio. You can now play it offline.</p></details>
+    </section>
+    <section id="fonctions" class="wrap block">
+      <p class="eyebrow">Features</p>
+      <h2>From the first link to the last file</h2>
+      <div class="grid">
+        <article><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8v4H8zM7 5H4v16h16V5h-3M8 12h8m-8 4h5"/></svg>
+          <h3>Add links in batches</h3><p>Paste a block of text to extract links. Check which files are available, rename them and group them into folders.</p>
+          <a data-show="capture" href="#apercu">Explore link capture ↑</a>
+        </article>
+        <article><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM10 9l5 3-5 3z"/></svg>
+          <h3>Video and audio</h3><p>Choose from the formats available for each Pinterest, YouTube, TikTok or Facebook video. With FFmpeg, you can also extract MP3 audio.</p>
+          <a data-show="format" href="#apercu">Explore format selection ↑</a>
+        </article>
+        <article><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h3l4-11 4 13 3-8h4"/></svg>
+          <h3>Speed controls</h3><p>Limit bandwidth or the number of simultaneous transfers. Pause and resume downloads when the server supports it.</p>
+          <a data-show="downloads" href="#apercu">Explore downloads ↑</a>
+        </article>
+      </div>
+    </section>
+    <section class="wrap block install" id="installation">
+      <div><p class="eyebrow">64-bit Windows</p><h2>Install TODOWN</h2>
+        <a class="cta" href="https://github.com/souma974/todown/releases/download/v0.2.0/TODOWN-Setup.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Windows</a>
+        <p>Version 0.2.0 · 7.3 MB · <a href="https://github.com/souma974/todown/releases">All releases ↗</a></p>
+      </div>
+      <div>
+        <ol>
+          <li><strong>Verify the download</strong><p>SOUMA signed the installer using a private certificate. Windows may show a warning if your PC does not trust the issuer. Check the source and file hash before opening it.</p></li>
+          <li><strong>Run TODOWN-Setup.exe</strong><p>Follow the installation wizard. In TODOWN, open Réglages → Général → Langue and select English. You can also set your download folder here.</p></li>
+          <li><strong>Add your first link</strong><p>In Link capture, paste a URL and click Analyze links. Select the files and start the download.</p></li>
+        </ol>
+        <details id="verification">
+          <summary>Verify the SHA‑256 hash</summary>
+          <p>Open PowerShell in your download folder and run this command.</p>
+          <code>Get-FileHash .\TODOWN-Setup.exe -Algorithm SHA256</code>
+          <p>Compare the result with the <a href="https://github.com/souma974/todown/releases/download/v0.2.0/SHA256SUMS.txt">hash published on GitHub</a>.</p>
+          <code id="hash">e8d144c1faa78d24237baa3ec5aee8a24629fff07070eae5edff693f3d8f1eb0</code>
+          <button id="copy" hidden>Copy hash</button><span id="feedback" role="status"></span>
+        </details>
+      </div>
+    </section>
+    <section class="wrap block faq" id="faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>How do I switch languages?</summary>
+        <p>Open Settings → General → Language or Réglages → Général → Langue. Select Français or English. TODOWN applies and saves your choice immediately.</p>
+      </details>
+      <details><summary>How do I download a Pinterest video?</summary>
+        <p>Open Settings → Online videos and install yt-dlp. Paste the pin URL into Link capture, analyze it and select an available format. FFmpeg is required to merge separate streams or produce MP3 files. Only download content you have permission to use.</p>
+      </details>
+      <details><summary>What other links can I add?</summary>
+        <p>TODOWN supports direct HTTP and HTTPS files, magnet links and .torrent files. Some file hosts require a separate subscription.</p>
+      </details>
+      <details><summary>How do I enable dark mode?</summary>
+        <p>Use Light or Dark at the top of TODOWN. In <a href="#apercu" data-show="settings">Settings</a> → General, choose System to follow your Windows theme.</p>
+      </details>
+      <details><summary>How do I report a problem?</summary>
+        <p><a href="https://github.com/souma974/todown/issues/new">Open a GitHub issue</a> with your Windows and TODOWN versions and steps to reproduce the issue. Remove personal data and private links from screenshots.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#"><img src="images/logo.png" width="32" height="32" alt="">TODOWN</a>
+    <a href="https://github.com/souma974/todown">GitHub repository ↗</a>
+    <a href="https://github.com/souma974/todown/releases">Versions ↗</a>
+    <a href="#">Back to top ↑</a>
+  </footer>
+</body>
+</html>

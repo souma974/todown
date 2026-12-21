@@ -7,17 +7,29 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/souma974/todown/releases/download/v0.1.9/TODOWN-Setup.exe"><img src="images/download.svg" width="304" alt="Télécharger TODOWN pour Windows 64 bits"></a>
+  <a href="https://github.com/souma974/todown/releases/download/v0.2.0/TODOWN-Setup.exe"><img src="images/download.svg" width="304" alt="Télécharger TODOWN pour Windows 64 bits"></a>
   <br>
-  <sub>Version 0.1.9 · Windows x64 · EXE · 7,3 Mo · Installateur non signé</sub>
+  <sub>Version 0.2.0 · Windows x64 · EXE · 7,3 Mo · Signé par SOUMA (certificat privé)</sub>
 </p>
 
 <p align="center">
+  <a href="README.en.md">English</a> ·
+  <a href="https://souma974.github.io/todown/#demo">▶ Démo Pinterest</a> ·
   <a href="https://souma974.github.io/todown/#apercu">Visite interactive</a> ·
   <a href="#installation">Installation</a> ·
   <a href="https://github.com/souma974/todown/releases">Versions</a> ·
   <a href="https://github.com/souma974/todown/issues/new">Signaler un problème</a>
 </p>
+
+## Télécharger une vidéo Pinterest de A à Z
+
+[![Lire la vidéo de démonstration de TODOWN, du lien Pinterest au MP4](video/pinterest.png)](https://souma974.github.io/todown/#demo)
+
+**[▶ Regarder la démo · 1 min 05](https://souma974.github.io/todown/#demo)** · [Télécharger le MP4](https://souma974.github.io/todown/video/pinterest.mp4)
+
+Suivez un téléchargement réel, du choix des outils à la vérification de l’image et du son. La vidéo utilise une voix de synthèse française et propose des sous-titres français et anglais. Le lecteur permet de passer directement à chaque étape.
+
+**Nouveau dans la version 0.2.0** · Ouvrez **Réglages → Général → Langue** pour passer du français à l’anglais. TODOWN mémorise ce choix.
 
 ## Vos téléchargements en un coup d’œil
 
@@ -66,12 +78,12 @@ Les captures utilisent des données de démonstration. [Comparer les modes clair
 
 ## Installation
 
-1. [Téléchargez TODOWN-Setup.exe](https://github.com/souma974/todown/releases/download/v0.1.9/TODOWN-Setup.exe) depuis la [version 0.1.9](https://github.com/souma974/todown/releases/tag/v0.1.9).
-2. Vérifiez le fichier avant de l’ouvrir. L’installateur ne porte pas de signature numérique et Windows peut afficher un avertissement.
-3. Lancez l’assistant, puis choisissez votre dossier dans **Réglages → Général**.
+1. [Téléchargez TODOWN-Setup.exe](https://github.com/souma974/todown/releases/download/v0.2.0/TODOWN-Setup.exe) depuis la [version 0.2.0](https://github.com/souma974/todown/releases/tag/v0.2.0).
+2. Vérifiez le fichier avant de l’ouvrir. Le certificat SOUMA est émis par une autorité privée. Windows peut afficher un avertissement si cette autorité n’est pas reconnue sur votre ordinateur.
+3. Lancez l’assistant, puis choisissez la langue et le dossier dans **Réglages → Général**.
 
 <details>
-<summary><strong>Vérifier l’empreinte SHA‑256 de la version 0.1.9</strong></summary>
+<summary><strong>Vérifier l’empreinte SHA‑256 de la version 0.2.0</strong></summary>
 
 Dans le dossier du fichier téléchargé, ouvrez PowerShell et exécutez la commande suivante.
 
@@ -79,10 +91,10 @@ Dans le dossier du fichier téléchargé, ouvrez PowerShell et exécutez la comm
 Get-FileHash .\TODOWN-Setup.exe -Algorithm SHA256
 ```
 
-Le résultat doit correspondre à l’[empreinte publiée avec cette version](https://github.com/souma974/todown/releases/download/v0.1.9/SHA256SUMS.txt).
+Le résultat doit correspondre à l’[empreinte publiée avec cette version](https://github.com/souma974/todown/releases/download/v0.2.0/SHA256SUMS.txt).
 
 ```text
-6a8312326b4681e14daba7a3aee2e5bc206569bd348b4588b3bc1db84ab9052d
+e8d144c1faa78d24237baa3ec5aee8a24629fff07070eae5edff693f3d8f1eb0
 ```
 
 </details>
